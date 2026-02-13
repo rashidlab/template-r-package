@@ -6,6 +6,21 @@
 
 Brief one-line description of what the package does.
 
+## Creating Your Repository
+
+When creating a new repository from this template:
+
+1. Click **"Use this template"** → **"Create a new repository"**
+2. Set **Owner** to `rashidlab` (not your personal account)
+3. Name your repository using the package name: `pkg-{packagename}` or just the package name
+   - Example: `pkg-adapthr` or `adapthr`
+   - Use lowercase
+4. Set visibility to **Private** (can change later)
+5. After creation, add **Topics**: `r-package`, your username, research area
+6. **Update DESCRIPTION** with your package name, title, and description
+
+See [Repository Organization](https://rashidlab.github.io/lab-handbook/policies/repository-organization.html) for full guidelines.
+
 ## Installation
 
 ```r
