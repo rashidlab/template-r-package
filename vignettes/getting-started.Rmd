@@ -1,0 +1,51 @@
+---
+title: "Getting Started with MyPackage"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Getting Started with MyPackage}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Introduction
+
+This vignette provides a quick introduction to **MyPackage**. Replace this content with documentation for your actual package.
+
+## Installation
+
+```{r, eval = FALSE}
+# Install from GitHub
+devtools::install_github("rashidlab/MyPackage")
+```
+
+## Basic Usage
+
+```{r setup}
+library(MyPackage)
+```
+
+### Example Function
+
+The `example_function()` demonstrates basic usage:
+```{r}
+# Basic usage
+result <- example_function(1:5)
+result
+
+# With scaling
+result_scaled <- example_function(1:5, scale = 2)
+result_scaled
+```
+
+## Next Steps
+
+- See `?example_function` for detailed documentation
+- Check out additional vignettes for advanced topics
+- Report issues at https://github.com/rashidlab/MyPackage/issues

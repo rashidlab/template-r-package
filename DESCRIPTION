@@ -1,0 +1,28 @@
+Package: MyPackage
+Type: Package
+Title: Short Title for the Package
+Version: 0.1.0
+Authors@R:
+    person(given = "First", family = "Last",
+           role = c("aut", "cre"),
+           email = "email@unc.edu",
+           comment = c(affiliation = "UNC Chapel Hill"))
+Description: One paragraph describing what the package does. Replace this
+    with a clear description of your package's purpose and main functionality.
+License: MIT + file LICENSE
+Depends: R (>= 4.2)
+Imports:
+    data.table,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+URL: https://github.com/rashidlab/MyPackage
+BugReports: https://github.com/rashidlab/MyPackage/issues
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.0
+Config/testthat/edition: 3
